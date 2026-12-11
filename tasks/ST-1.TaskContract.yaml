@@ -1,0 +1,16 @@
+apiVersion: orun.io/v1
+kind: TaskContract
+metadata:
+  name: ST-1
+  title: Home & Collections
+spec:
+  goal: "A home page with featured products and curated collections to browse from. Home page showing featured products and collection grids. Collection pages listing products in each category. Navigation between collections and back to home."
+  deps: []
+  envs: []
+  affects:
+    - web
+  doneWhen:
+    - "A visitor can load the home page and see featured products"
+    - "A visitor can open a collection and see its products"
+    - "Every link and image works and loads correctly"
+  gates: []

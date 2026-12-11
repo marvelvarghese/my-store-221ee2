@@ -1,0 +1,16 @@
+apiVersion: orun.io/v1
+kind: TaskContract
+metadata:
+  name: ST-3
+  title: Search
+spec:
+  goal: "Find products by name or keyword. Search bar accessible from the header. Search results page showing matching products. Empty state when nothing matches."
+  deps: []
+  envs: []
+  affects:
+    - web
+  doneWhen:
+    - "A visitor can type in the search bar and see results"
+    - "A visitor can click a search result and land on its product page"
+    - "A search with no matches shows a clear empty state"
+  gates: []

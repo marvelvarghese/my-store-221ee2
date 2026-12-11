@@ -1,0 +1,17 @@
+apiVersion: orun.io/v1
+kind: TaskContract
+metadata:
+  name: ST-4
+  title: Cart
+spec:
+  goal: "Add items to your cart, adjust quantities and see the running total. Add to cart adds the item with the selected variant. Cart drawer or page showing items, quantities and total. Quantity adjustment and remove-from-cart controls."
+  deps: []
+  envs: []
+  affects:
+    - web
+  doneWhen:
+    - "A visitor can add an item to the cart and see it there"
+    - "A visitor can change the quantity of an item in the cart"
+    - "A visitor can remove an item from the cart"
+    - "The total updates correctly when quantities change"
+  gates: []
