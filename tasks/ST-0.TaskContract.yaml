@@ -1,0 +1,16 @@
+apiVersion: orun.io/v1
+kind: TaskContract
+metadata:
+  name: ST-0
+  title: Storefront, written down
+spec:
+  goal: "The Storefront epic, written down as its design: the doc set and a contract for each of its tasks."
+  deps: []
+  envs: []
+  affects:
+    - web
+  doneWhen:
+    - "specs/epics/my-store-storefront/ has README.md, design.md, implementation-plan.md, risks-and-open-questions.md and IMPLEMENTATION-STATUS.md"
+    - "tasks/ has a TaskContract.yaml for ST-0, ST-1, ST-2, ST-3, ST-4, matching the contract attached to it"
+    - "Each of the five docs is attached to the plan with orun spec push"
+  gates: []

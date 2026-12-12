@@ -1,0 +1,16 @@
+apiVersion: orun.io/v1
+kind: TaskContract
+metadata:
+  name: ST-2
+  title: Product Pages
+spec:
+  goal: "See full product details, images, variants and pricing. Product detail page with images, name, price and description. Variant selector (size, colour etc.) where the demo catalogue has them. Add-to-cart button."
+  deps: []
+  envs: []
+  affects:
+    - web
+  doneWhen:
+    - "A visitor can open any product from a collection and see its details"
+    - "A visitor can switch between variants and see the price update"
+    - "The page loads every image without errors"
+  gates: []
